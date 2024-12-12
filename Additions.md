@@ -18,7 +18,7 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Jjjs8gD/Screenshot-20241212-230555.png" alt="Screenshot-20241212-230555" border="0"></a>
 
 
-# The Connector.
+# The Connector
 
 This item requires energy.
 
