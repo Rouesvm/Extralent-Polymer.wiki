@@ -1,4 +1,4 @@
-# Block recipes
+# Recipes
 
 ## Items
 
