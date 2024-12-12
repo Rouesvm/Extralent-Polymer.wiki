@@ -1,7 +1,7 @@
 | Connector |
-| ----------- |
+| --- |
 |<a href="https://imgbb.com/"><img src="https://i.ibb.co/HhNzm2Y/transmitter-export.png" alt="transmitter-export" border="0"></a>|
-|Storage|
+|**Storage**|
 |100 kE|
 
 ## Recipes
