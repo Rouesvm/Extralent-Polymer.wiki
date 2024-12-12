@@ -23,7 +23,7 @@ and also get energy.
 
 === Use this setup. ===
 
-==== Requires a Generator and a <a href="https://minecraft.wiki/w/Hopper" title="hopper">Hopper</a> ====
+'''Requires a Generator and a <a href="https://minecraft.wiki/w/Hopper" title="hopper">Hopper</a>'''
 
 * Put the coal into the hopper.
 
