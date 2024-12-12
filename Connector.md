@@ -1,4 +1,17 @@
-![Connector Recipe](https://camo.githubusercontent.com/4c67c5438b3623c562741281a440f43a0ac405c7192f6ff04b1622da5f7f4ba7/68747470733a2f2f692e6962622e636f2f44317130624b632f53637265656e73686f742d32303234313231322d3233303730322e706e67)
+### Connector
+***
+>
+> Power
+> 
+> | Maximum Capacity  | Maximum Input |
+> | ------------- | ------------- |
+> | 100,000  | 1,000  |
+>
+>
+>
+> ![Connector Recipe](https://camo.githubusercontent.com/4c67c5438b3623c562741281a440f43a0ac405c7192f6ff04b1622da5f7f4ba7/68747470733a2f2f692e6962622e636f2f44317130624b632f53637265656e73686f742d32303234313231322d3233303730322e706e67)
+>
+***
 
 This item requires energy.
 
