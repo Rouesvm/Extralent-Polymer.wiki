@@ -1,4 +1,4 @@
-{| class="wikitable" style="margin-left: auto; margin-right: 0px;"
+{| 
 !| Connector
 |-
 | <img src="https://i.ibb.co/HhNzm2Y/transmitter-export.png" alt="transmitter-export" border="0">
