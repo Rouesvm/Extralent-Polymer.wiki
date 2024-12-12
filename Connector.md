@@ -1,7 +1,6 @@
 ### Connector
 ***
 >
-> Power
 > 
 > | Maximum Capacity  | Maximum Input |
 > | ------------- | ------------- |
