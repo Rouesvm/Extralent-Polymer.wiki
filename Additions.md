@@ -21,7 +21,10 @@
 # The Connector.
 
 This item requires energy.
-To get energy and charge this item. 
+
+
+To charge this item 
+and also get energy. 
 
 
 ### Use this setup.
