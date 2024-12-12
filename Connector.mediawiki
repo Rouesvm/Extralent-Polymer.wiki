@@ -1,0 +1,42 @@
+{| class="wikitable" style="margin-left: auto; margin-right: 0px;"
+!| Connector
+|-
+| <img src="https://i.ibb.co/HhNzm2Y/transmitter-export.png" alt="transmitter-export" border="0">
+|-
+!| Storage
+|-
+!| 100 kE
+|}
+
+== Recipes ==
+
+<img src="https://camo.githubusercontent.com/4c67c5438b3623c562741281a440f43a0ac405c7192f6ff04b1622da5f7f4ba7/68747470733a2f2f692e6962622e636f2f44317130624b632f53637265656e73686f742d32303234313231322d3233303730322e706e67" alt="Connector Recipe" border="0">
+
+== Charging this item. ==
+
+This item requires energy.
+
+
+To charge this item 
+and also get energy. 
+
+
+=== Use this setup. ===
+
+==== Requires a Generator and a <a href="https://minecraft.wiki/w/Hopper" title="hopper">Hopper</a> ====
+
+* Put the coal into the hopper.
+
+<img src="https://i.ibb.co/N90yW8w/2024-12-12-23-46-51.png" alt="2024-12-12-23-46-51" border="0">
+
+
+=== To charge the item. ===
+
+* Right click with the item to insert it into the generator.
+* Right click again to take it out!
+
+<img src="https://i.ibb.co/F6p46fN/2024-12-12-23-47-27.png" alt="2024-12-12-23-47-27" border="0">
+
+=== Item is charged. ===
+<img src="https://i.ibb.co/CzVVsvn/Screenshot-20241212-234752.png" alt="Screenshot-20241212-234752" border="0">
+
