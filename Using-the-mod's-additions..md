@@ -1,5 +1,3 @@
-# Connector Item
-
 This item requires energy.
 
 
