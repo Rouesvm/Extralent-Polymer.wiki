@@ -21,6 +21,8 @@ and also get energy.
 
 ### Use this setup.
 
+#### Requires a [Generator]() and a [Hopper](https://minecraft.wiki/w/Hopper)
+
 * Put the coal into the hopper.
 
 <a href="https://ibb.co/ZBQMcny"><img src="https://i.ibb.co/N90yW8w/2024-12-12-23-46-51.png" alt="2024-12-12-23-46-51" border="0"></a>
