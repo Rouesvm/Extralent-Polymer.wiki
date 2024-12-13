@@ -23,6 +23,8 @@ and also get energy.
 
 === Use this setup. ===
 
+''Works with any items that is chargeable.''
+
 '''Requires a Generator and a <a href="https://minecraft.wiki/w/Hopper" title="hopper">Hopper</a>'''
 
 * Put the coal into the hopper.
@@ -31,8 +33,6 @@ and also get energy.
 
 
 === To charge the item. ===
-
-''Works with any items that is chargeable.''
 
 * Right click with the item to insert it into the generator.
 * Right click again to take it out!
