@@ -5,3 +5,6 @@
 
 ## Items
 ### [Connector](https://github.com/Rouesvm/Extralent-Polymer/wiki/Connector)
+
+## Blocks
+### [Generator](https://github.com/Rouesvm/Extralent-Polymer/wiki/Generator)
