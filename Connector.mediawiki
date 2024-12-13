@@ -32,6 +32,8 @@ and also get energy.
 
 === To charge the item. ===
 
+''Works with any items that is chargeable.''
+
 * Right click with the item to insert it into the generator.
 * Right click again to take it out!
 
