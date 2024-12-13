@@ -25,7 +25,7 @@ and also get energy.
 
 ''Works with any items that is chargeable.''
 
-'''Requires a Generator and a <a href="https://minecraft.wiki/w/Hopper" title="hopper">Hopper</a>'''
+'''Requires a <a href="https://github.com/Rouesvm/Extralent-Polymer/wiki/Generator" title="generator">Generator</a> and a <a href="https://minecraft.wiki/w/Hopper" title="hopper">Hopper</a>'''
 
 * Put the coal into the hopper.
 
