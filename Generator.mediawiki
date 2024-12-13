@@ -1,0 +1,20 @@
+{|
+!| Generator
+|-
+!| Image
+|}
+{|
+!| Storage
+!| Output
+|-
+!|1k/E
+!|250 kE
+|}
+
+== Recipe ==
+
+<img src="https://camo.githubusercontent.com/7fe648add24af9f8d0151313ca0a353640bda50a91e15a6a504b67b35ff3c01d/68747470733a2f2f692e6962622e636f2f634e4738667a4e2f53637265656e73686f742d32303234313231322d3233303631312e706e67" alt="Screenshot-20241212-230611" border="0" data-canonical-src="https://i.ibb.co/cNG8fzN/Screenshot-20241212-230611.png">
+
+== How to use ==
+Connecting this with a transporter on any face of the block will only input onto it. 
+Burn with any burnable fuel to generate energy.
